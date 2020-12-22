@@ -1,34 +1,25 @@
 
-* Sensors 
+Sensors 
 
-  * Supply data / feedback to the Controller through the gateway 
+Supply data / feedback to the Controller through the gateway 
 
-  * Sensor Payload Json Object 
+Sensor Payload Json Object
+  * {“ID: 123, “Location”: “Office Door”, “Type”: “Reed Switch”, “Payload”: {“State”: “Open”}} 
 
-    * {“ID: 123, “Location”: “Office Door”, “Type”: “Reed Switch”, “Payload”: {“State”: “Open”}} 
-
-* Gateway 
-
+Gateway 
   * MQTT Pub / Subscribe system 
 
 * Controller 
-
   * Receive data / feedback from the sensors through the Gateway. 
-
   * Collect information from the internet 
+     * Weather 
+     * Events 
+     * IFTT  
 
-    * Weather 
+Scenes 
 
-    * Events 
-
-    * IFTT  
-
-    * Scenes 
-
-* Control Panels 
-
+Control Panels 
   * UI for communicating with the Controller 
-
   * Configuring Scenes and Events with the Controller. 
 
 
@@ -38,7 +29,7 @@
 
 Sensors will have a standard library that will handle the basics like: 
 
-* Auto Connect – The controller will send out a beacon that all controllers will listen for. This will allow the sensors and controller to find each other and auto configure. 
+* Auto Connect – The controller will send out a beacon that all sensors will listen for. This will allow the sensors and controller to find each other and auto configure. 
 
 * Auto Configure – Once the Controller “sees” the sensor: 
 
